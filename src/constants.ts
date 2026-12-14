@@ -44,7 +44,7 @@ export const RESUME_DATA = {
   ],
   experience: [
     {
-      company: "Stockmate Asset Management Limited",
+      company: "Stockmate Securities Limited",
       role: "Flutter Developer (Asst. Sr. Executive Officer)",
       period: "Aug. 2026 – Present",
       location: "Block-I, 5th Avenue, Bashundhara R/A, Vatara, Dhaka-1229",
@@ -55,7 +55,7 @@ export const RESUME_DATA = {
       ]
     },
     {
-      company: "Stockmate Asset Management Limited",
+      company: "Stockmate Securities Limited",
       role: "Flutter Developer (Sr. Principal Officer)",
       period: "Mar. 2026 – Aug. 2026",
       location: "Block-I, 5th Avenue, Bashundhara R/A, Vatara, Dhaka-1229",
