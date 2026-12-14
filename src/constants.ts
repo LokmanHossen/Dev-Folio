@@ -31,7 +31,7 @@ export const RESUME_DATA = {
     linkedin: "https://linkedin.com/in/lokman05",
     github: "https://github.com/LokmanHossen",
     leetcode: "https://leetcode.com/u/MdLokmanHossen",
-    cv: "https://drive.google.com/file/d/1QNGz19W3pZ3WTCOt3vpp7g-RAyr5vQpq/view?usp=sharing"
+    cv: "https://drive.google.com/file/d/1KEKskU77i6YfyGFbRIV_n7ufrCVG82g0/view?usp=sharing"
   },
   objective: "Flutter Developer with almost 2 years of professional experience, developing cross-platform mobile applications for Android and iOS using Flutter and Dart. Skilled in integrating REST APIs, Firebase services, Google Maps, and WebSocket to build scalable and high-performance applications. Experienced in implementing modern UI/UX designs, managing state with GetX, Riverpod, and Bloc, and handling the complete mobile app lifecycle including App Store and Google Play deployments. Passionate about writing clean, maintainable code and delivering optimized user experiences",
   skills: [
